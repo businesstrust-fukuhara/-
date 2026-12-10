@@ -1,0 +1,1888 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="format-detection" content="telephone=no">
+  <title>家族4人＋トイプードルで行く！関東1泊2日 厳選11施設 比較ガイド（スマホ対応版）</title>
+  <style>
+    :root {
+      --bg-color: #faf8f5;
+      --card-bg: #ffffff;
+      --primary: #2e5a44;
+      --primary-dark: #1f4030;
+      --primary-light: #e8f0ec;
+      --accent: #c86d51;
+      --accent-dark: #a8543a;
+      --accent-light: #fdf0ec;
+      --gold-bg: #fbf7eb;
+      --gold-border: #e6d5a7;
+      --gold-text: #7c5c12;
+      --text-main: #2d2d2d;
+      --text-muted: #666666;
+      --border-color: #e5e0d8;
+      --shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 76px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2e5a44 0%, #437a5e 100%);
+      color: #ffffff;
+      padding: 3.2rem 1.25rem;
+      text-align: center;
+      position: relative;
+    }
+
+    header .badge {
+      display: inline-block;
+      background-color: rgba(255, 255, 255, 0.2);
+      padding: 0.35rem 1rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.9rem;
+    }
+
+    header h1 {
+      font-size: 1.85rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+      letter-spacing: 0.02em;
+      line-height: 1.4;
+    }
+
+    header p {
+      font-size: 0.98rem;
+      max-width: 720px;
+      margin: 0 auto;
+      opacity: 0.92;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+    }
+
+    .intro-box {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow);
+    }
+
+    .intro-box h2 {
+      font-size: 1.2rem;
+      color: var(--primary);
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .criteria-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0.9rem;
+    }
+
+    .criteria-item {
+      background-color: var(--primary-light);
+      padding: 0.95rem 1.15rem;
+      border-radius: 10px;
+    }
+
+    .criteria-item strong {
+      display: block;
+      color: var(--primary);
+      font-size: 0.96rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .criteria-item span {
+      font-size: 0.87rem;
+      color: var(--text-main);
+    }
+
+    /* フィルター・絞り込みバー（スマホ横スワイプ対応） */
+    .filter-panel {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 1.25rem 1.35rem;
+      margin-bottom: 2.2rem;
+      box-shadow: var(--shadow);
+    }
+
+    .filter-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .filter-title {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .filter-count {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--accent);
+      background-color: var(--accent-light);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+    }
+
+    .filter-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    .filter-btn {
+      border: 1px solid var(--border-color);
+      background-color: #fcfbf9;
+      color: var(--text-main);
+      font-size: 0.86rem;
+      font-weight: 600;
+      min-height: 40px;
+      padding: 0.45rem 0.95rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .filter-btn.active {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 1.5rem;
+      color: var(--primary);
+      margin-bottom: 1.85rem;
+      position: relative;
+      padding-bottom: 0.6rem;
+    }
+
+    .section-title::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 3px;
+      background-color: var(--accent);
+      margin: 0.6rem auto 0;
+      border-radius: 2px;
+    }
+
+    .hotel-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2.25rem;
+      margin-bottom: 3.5rem;
+    }
+
+    .hotel-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .hotel-card.hidden {
+      display: none;
+    }
+
+    .hotel-card.is-favorite {
+      border: 2px solid var(--accent);
+      box-shadow: 0 8px 24px rgba(200, 109, 81, 0.16);
+    }
+
+    .hotel-header {
+      background-color: var(--primary-light);
+      padding: 1rem 1.5rem;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .header-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .hotel-tag {
+      background-color: var(--accent);
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.25rem 0.75rem;
+      border-radius: 6px;
+    }
+
+    .hotel-new-badge {
+      background-color: #2e5a44;
+      color: #ffffff;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      letter-spacing: 0.04em;
+    }
+
+    .hotel-area {
+      font-size: 0.86rem;
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .fav-btn {
+      background-color: #ffffff;
+      border: 1px solid var(--border-color);
+      color: var(--text-muted);
+      font-size: 0.84rem;
+      font-weight: 700;
+      min-height: 38px;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: all 0.2s ease;
+    }
+
+    .fav-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .fav-btn.active {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .hotel-visual {
+      position: relative;
+      width: 100%;
+      height: 210px;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .hotel-visual svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .visual-caption {
+      position: absolute;
+      bottom: 10px;
+      right: 12px;
+      background-color: rgba(25, 35, 30, 0.76);
+      color: #ffffff;
+      font-size: 0.75rem;
+      padding: 0.28rem 0.7rem;
+      border-radius: 999px;
+      backdrop-filter: blur(4px);
+    }
+
+    .hotel-body {
+      padding: 1.65rem;
+    }
+
+    .hotel-name {
+      font-size: 1.38rem;
+      color: var(--text-main);
+      margin-bottom: 0.45rem;
+      line-height: 1.4;
+    }
+
+    .hotel-catch {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 0.95rem;
+      line-height: 1.5;
+    }
+
+    .hotel-desc {
+      font-size: 0.94rem;
+      margin-bottom: 1.3rem;
+    }
+
+    .price-box {
+      background-color: var(--gold-bg);
+      border: 1px solid var(--gold-border);
+      border-radius: 10px;
+      padding: 0.95rem 1.2rem;
+      margin-bottom: 1.2rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .price-main {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .price-label {
+      font-size: 0.79rem;
+      font-weight: 700;
+      color: var(--gold-text);
+      letter-spacing: 0.03em;
+    }
+
+    .price-value {
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: #2d2410;
+    }
+
+    .price-note {
+      font-size: 0.83rem;
+      color: #5c4b23;
+      max-width: 490px;
+      line-height: 1.55;
+    }
+
+    .points-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 0.9rem;
+      background-color: #fcfbf9;
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 1rem 1.2rem;
+      margin-bottom: 1.3rem;
+    }
+
+    .point-box h4 {
+      font-size: 0.89rem;
+      color: var(--primary);
+      margin-bottom: 0.25rem;
+    }
+
+    .point-box p {
+      font-size: 0.87rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .hotel-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.9rem;
+      padding-top: 0.85rem;
+      border-top: 1px dashed var(--border-color);
+    }
+
+    .hp-url-text {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      word-break: break-all;
+    }
+
+    .btn-hp {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      background-color: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 700;
+      min-height: 46px;
+      padding: 0.7rem 1.35rem;
+      border-radius: 10px;
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn-hp:hover {
+      background-color: var(--primary-dark);
+      transform: translateY(-1px);
+    }
+
+    .empty-message {
+      display: none;
+      text-align: center;
+      background-color: var(--card-bg);
+      border: 1px dashed var(--border-color);
+      border-radius: 14px;
+      padding: 2.2rem 1.25rem;
+      color: var(--text-muted);
+      margin-bottom: 3rem;
+    }
+
+    .empty-message.visible {
+      display: block;
+    }
+
+    /* 比較表（PCはテーブル、スマホは縦積み比較カードに自動最適化） */
+    .table-wrapper {
+      overflow-x: auto;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+      margin-bottom: 1rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+
+    th, td {
+      padding: 0.95rem 1rem;
+      text-align: left;
+      border-bottom: 1px solid var(--border-color);
+      vertical-align: middle;
+    }
+
+    th {
+      background-color: var(--primary);
+      color: #ffffff;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tr:nth-child(even) td {
+      background-color: #faf9f6;
+    }
+
+    .table-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      font-weight: 700;
+      text-decoration: none;
+      border: 1px solid var(--primary);
+      min-height: 36px;
+      padding: 0.3rem 0.75rem;
+      border-radius: 8px;
+      white-space: nowrap;
+      font-size: 0.82rem;
+      transition: all 0.2s ease;
+    }
+
+    .table-link:hover {
+      background-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .table-caption {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 3.5rem;
+      text-align: right;
+    }
+
+    .checklist-box {
+      background-color: var(--accent-light);
+      border: 1px solid #f0d5cc;
+      border-radius: 14px;
+      padding: 1.5rem;
+    }
+
+    .checklist-box h3 {
+      color: var(--accent);
+      font-size: 1.15rem;
+      margin-bottom: 1rem;
+    }
+
+    .checklist-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 0.65rem 1.25rem;
+      list-style: none;
+    }
+
+    .checklist-grid li label {
+      font-size: 0.92rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      background-color: rgba(255, 255, 255, 0.75);
+      padding: 0.65rem 0.85rem;
+      border-radius: 10px;
+      min-height: 44px;
+      cursor: pointer;
+    }
+
+    .checklist-grid input[type="checkbox"] {
+      accent-color: var(--accent);
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border-color);
+    }
+
+    /* 下部固定クイックナビゲーションバー */
+    .mobile-bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background-color: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-top: 1px solid var(--border-color);
+      box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.08);
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 0.45rem 0.5rem calc(0.45rem + env(safe-area-inset-bottom));
+      z-index: 1000;
+    }
+
+    .bottom-nav-btn {
+      flex: 1;
+      max-width: 180px;
+      background: none;
+      border: none;
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 0.78rem;
+      font-weight: 700;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.15rem;
+      min-height: 46px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .bottom-nav-btn span.nav-icon {
+      font-size: 1.05rem;
+      line-height: 1.2;
+    }
+
+    .bottom-nav-btn.highlight {
+      color: var(--accent);
+    }
+
+    /* スマホ画面専用レイアウト調整（768px以下） */
+    @media (max-width: 768px) {
+      header {
+        padding: 2.3rem 1rem;
+      }
+      header h1 {
+        font-size: 1.38rem;
+      }
+      header p {
+        font-size: 0.88rem;
+      }
+      .container {
+        padding: 1.4rem 0.9rem 2.5rem;
+      }
+      .intro-box {
+        padding: 1.2rem;
+        margin-bottom: 1.5rem;
+      }
+      .filter-panel {
+        padding: 1rem;
+        margin-bottom: 1.75rem;
+      }
+      /* スマホではフィルターを横スワイプ可能な1行チップに */
+      .filter-buttons {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: 0.35rem;
+        scrollbar-width: none;
+      }
+      .filter-buttons::-webkit-scrollbar {
+        display: none;
+      }
+      .filter-btn {
+        flex-shrink: 0;
+        font-size: 0.83rem;
+        padding: 0.4rem 0.85rem;
+      }
+      .section-title {
+        font-size: 1.28rem;
+        margin-bottom: 1.4rem;
+      }
+      .hotel-list {
+        gap: 1.75rem;
+      }
+      .hotel-header {
+        padding: 0.85rem 1rem;
+      }
+      .fav-btn {
+        width: 100%;
+        justify-content: center;
+      }
+      .hotel-visual {
+        height: 165px;
+      }
+      .visual-caption {
+        font-size: 0.7rem;
+        right: 8px;
+        bottom: 8px;
+        max-width: calc(100% - 16px);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .hotel-body {
+        padding: 1.15rem;
+      }
+      .hotel-name {
+        font-size: 1.18rem;
+      }
+      .hotel-catch {
+        font-size: 0.93rem;
+      }
+      .hotel-desc {
+        font-size: 0.9rem;
+      }
+      .price-box {
+        padding: 0.85rem 1rem;
+      }
+      .price-value {
+        font-size: 1.08rem;
+      }
+      .btn-hp {
+        width: 100%;
+      }
+
+      /* スマホでは比較表を横スクロール不要のカード形式に変換 */
+      .table-wrapper {
+        background: transparent;
+        border: none;
+        box-shadow: none;
+        overflow: visible;
+      }
+      table, thead, tbody, th, td, tr {
+        display: block;
+      }
+      thead {
+        display: none;
+      }
+      tbody tr {
+        background-color: var(--card-bg) !important;
+        border: 1px solid var(--border-color);
+        border-radius: 14px;
+        padding: 1rem;
+        margin-bottom: 1rem;
+        box-shadow: var(--shadow);
+      }
+      tbody td {
+        border-bottom: 1px dashed var(--border-color);
+        padding: 0.55rem 0;
+        display: flex;
+        flex-direction: column;
+        gap: 0.15rem;
+        font-size: 0.88rem;
+      }
+      tbody td:first-child {
+        font-size: 1.02rem;
+        color: var(--primary);
+        border-bottom: 1px solid var(--border-color);
+        padding-top: 0;
+        padding-bottom: 0.65rem;
+      }
+      tbody td:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+        padding-top: 0.75rem;
+      }
+      tbody td::before {
+        content: attr(data-label);
+        font-size: 0.74rem;
+        font-weight: 700;
+        color: var(--text-muted);
+      }
+      tbody td:first-child::before,
+      tbody td:last-child::before {
+        display: none;
+      }
+      .table-link {
+        width: 100%;
+        min-height: 42px;
+        background-color: var(--primary-light);
+      }
+      .table-caption {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header id="top">
+    <div class="badge">KANTO FAMILY &amp; DOG TRIP 1泊2日・スマホ対応版</div>
+    <h1>父・母・自分・妹＋トイプードルで行く！<br>関東のおすすめ宿泊先 厳選11選</h1>
+    <p>大人4名がゆったり寛げて、小型犬も大満足。スマホでそのまま見比べられる家族会議ガイドです。</p>
+  </header>
+
+  <main class="container">
+
+    <section class="intro-box">
+      <h2>今回の宿選び 3つのこだわりポイント</h2>
+      <div class="criteria-grid">
+        <div class="criteria-item">
+          <strong>1. 大人4名がゆったり泊まれる客室</strong>
+          <span>スイートやデラックス、4ベッドルーム、特別室、コテージなど、家族4人が同じ空間で団らんできる広さを重視しました。</span>
+        </div>
+        <div class="criteria-item">
+          <strong>2. トイプードルに優しい安心設備</strong>
+          <span>小型犬専用ランや滑りにくい床材、部屋食・愛犬同伴レストランなど、ワンちゃんがストレスなく楽しめる環境を厳選。</span>
+        </div>
+        <div class="criteria-item">
+          <strong>3. ご両親も満足の温泉＆グルメ</strong>
+          <span>源泉かけ流し温泉や部屋食懐石、本格フレンチ、豪華バイキング、BBQまで、世代を問わず感動できる名宿11選です。</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="filter-panel" id="filterSection" aria-label="宿泊施設の絞り込み">
+      <div class="filter-header">
+        <span class="filter-title">🔍 エリア・旅のスタイルで絞り込む（横にスワイプできます）</span>
+        <span class="filter-count" id="visibleCount">表示中：11施設 / 全11施設</span>
+      </div>
+      <div class="filter-buttons">
+        <button type="button" class="filter-btn active" data-filter="all">すべて表示（11）</button>
+        <button type="button" class="filter-btn" data-filter="favorites" id="favFilterBtn">★ 家族の候補（0）</button>
+        <button type="button" class="filter-btn" data-filter="chiba">千葉エリア（4）</button>
+        <button type="button" class="filter-btn" data-filter="kanagawa">神奈川・箱根・湯河原（3）</button>
+        <button type="button" class="filter-btn" data-filter="tochigi-gunma">栃木・群馬・高原（4）</button>
+        <button type="button" class="filter-btn" data-filter="in-room">部屋食・高級旅館（2）</button>
+        <button type="button" class="filter-btn" data-filter="ocean">海辺リゾート（2）</button>
+        <button type="button" class="filter-btn" data-filter="budget">比較的リーズナブル（〜12万円目安）</button>
+      </div>
+    </section>
+
+    <h2 class="section-title">おすすめの宿泊施設 11選</h2>
+
+    <div class="empty-message" id="emptyMessage">
+      該当する施設がありません。別の条件を選ぶか、各カードの「☆ 候補に入れる」を押して候補リストを作成してください。
+    </div>
+
+    <div class="hotel-list" id="hotelList">
+
+      <!-- 1. 小谷流の里 ドギーズアイランド -->
+      <article class="hotel-card" data-hotel-id="hotel-1" data-tags="chiba budget">
+        <div class="hotel-header">
+          <div class="header-left">
+            <span class="hotel-tag">愛犬ファーストの楽園</span>
+            <span class="hotel-area">千葉県八街市（都心から車で約1時間）</span>
+          </div>
+          <button type="button" class="fav-btn" aria-pressed="false">☆ 候補に入れる</button>
+        </div>
+        <div class="hotel-visual">
+          <svg viewBox="0 0 800 215" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="小谷流の里 ドギーズアイランド イメージイラスト">
+            <defs>
+              <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#87ceeb"/>
+                <stop offset="100%" stop-color="#e4f5d8"/>
+              </linearGradient>
+              <linearGradient id="lawn1" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#7bc043"/>
+                <stop offset="100%" stop-color="#4e8d29"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="215" fill="url(#sky1)"/>
+            <circle cx="680" cy="48" r="26" fill="#fff7b2" opacity="0.85"/>
+            <path d="M0 132 Q200 102 420 127 T800 117 L800 215 L0 215 Z" fill="#9bd665"/>
+            <path d="M0 152 Q260 132 520 152 T800 142 L800 215 L0 215 Z" fill="url(#lawn1)"/>
+            <g fill="#2e6b34">
+              <circle cx="95" cy="112" r="28"/><circle cx="122" cy="117" r="22"/><circle cx="72" cy="119" r="20"/>
+              <rect x="92" y="127" width="8" height="22" fill="#5c4033"/>
+              <circle cx="710" cy="107" r="30"/><circle cx="738" cy="115" r="22"/>
+              <rect x="708" y="125" width="8" height="22" fill="#5c4033"/>
+            </g>
+            <g transform="translate(260, 75)">
+              <rect x="15" y="28" width="130" height="46" rx="4" fill="#fffdf8" stroke="#d4c5b0" stroke-width="2"/>
+              <polygon points="5,30 80,2 155,30" fill="#c86d51"/>
+              <rect x="35" y="42" width="22" height="20" rx="2" fill="#9ad1ea"/>
+              <rect x="103" y="42" width="22" height="20" rx="2" fill="#9ad1ea"/>
+              <rect x="70" y="44" width="20" height="30" fill="#8b5a2b"/>
+            </g>
+            <g transform="translate(475, 148)" fill="#b86b35">
+              <circle cx="14" cy="10" r="8"/>
+              <circle cx="9" cy="8" r="4.5" fill="#9e5624"/>
+              <ellipse cx="28" cy="16" rx="12" ry="7.5"/>
+              <rect x="19" y="21" width="4" height="9" rx="2"/>
+              <rect x="32" y="21" width="4" height="9" rx="2"/>
+              <circle cx="40" cy="12" r="3.5"/>
+            </g>
+            <text x="32" y="44" font-family="sans-serif" font-size="14" font-weight="bold" fill="#234d2c" opacity="0.85">FOREST &amp; NATURAL LAWN RESORT</text>
+          </svg>
+          <span class="visual-caption">広大な天然芝ドッグランと森のコテージイメージ</span>
+        </div>
+        <div class="hotel-body">
+          <h3 class="hotel-name">1. 小谷流の里 ドギーズアイランド</h3>
+          <p class="hotel-catch">日本最大級のドッグリゾート！ワンちゃんも家族も一日中遊び尽くせる</p>
+          <p class="hotel-desc">
+            広大な里山の自然の中に、小型犬専用を含む複数の天然芝ドッグラン、全長約1.2kmのフォレストウォーク、愛犬と一緒に入れるカフェやレストランが集結した一大リゾートです。移動時間が短いため、車酔いしやすいワンちゃんやご両親にも負担が少なく、到着後すぐにたっぷり遊べます。
+          </p>
+          <div class="price-box">
+            <div class="price-main">
+              <span class="price-label">💰 1泊2日 料金目安（大人4名＋トイプードル1匹）</span>
+              <span class="price-value">4名合計 約80,000円 〜 130,000円前後</span>
+            </div>
+            <p class="price-note">
+              1名あたり約20,000円〜32,500円（朝夕食付きプラン目安）／愛犬宿泊料：小型犬1頭 別途3,300円〜4,400円前後（※時期・客室タイプにより変動）
+            </p>
+          </div>
+          <div class="points-grid">
+            <div class="point-box">
+              <h4>4名宿泊のおすすめ客室</h4>
+              <p>本館「デラックススイート」や、2階建てメゾネットの「サウスウイング」など4名定員の広々とした客室が充実。</p>
+            </div>
+            <div class="point-box">
+              <h4>最高の思い出ポイント</h4>
+              <p>レストランもすべて愛犬同伴OK。トイプードルちゃん用のメニューもあり、家族全員で食卓を囲めます。</p>
+            </div>
+          </div>
+          <div class="hotel-actions">
+            <span class="hp-url-text">公式URL：https://doggys-island.jp/</span>
+            <a href="https://doggys-island.jp/" target="_blank" rel="noopener noreferrer" class="btn-hp">公式ホームページで写真・空室を見る ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. レジーナリゾート箱根 雲外荘 -->
+      <article class="hotel-card" data-hotel-id="hotel-2" data-tags="kanagawa in-room">
+        <div class="hotel-header">
+          <div class="header-left">
+            <span class="hotel-tag">大人の上質温泉旅館</span>
+            <span class="hotel-area">神奈川県箱根町（強羅温泉）</span>
+          </div>
+          <button type="button" class="fav-btn" aria-pressed="false">☆ 候補に入れる</button>
+        </div>
+        <div class="hotel-visual">
+          <svg viewBox="0 0 800 215" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="レジーナリゾート箱根 雲外荘 イメージイラスト">
+            <defs>
+              <linearGradient id="sky2" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#2c3e50"/>
+                <stop offset="60%" stop-color="#6c5b7b"/>
+                <stop offset="100%" stop-color="#c06c84"/>
+              </linearGradient>
+              <linearGradient id="onsen2" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#76c7c0"/>
+                <stop offset="100%" stop-color="#3b8d99"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="215" fill="url(#sky2)"/>
+            <circle cx="650" cy="52" r="24" fill="#fff5d6" opacity="0.9"/>
+            <path d="M0 138 L180 62 L360 132 L540 52 L740 128 L800 112 L800 215 L0 215 Z" fill="#233238" opacity="0.85"/>
+            <rect x="220" y="145" width="360" height="58" rx="14" fill="#5d534a"/>
+            <rect x="234" y="155" width="332" height="40" rx="8" fill="url(#onsen2)"/>
+            <path d="M310 147 Q300 127 315 109 T310 78" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.45" stroke-linecap="round"/>
+            <path d="M400 147 Q412 125 396 105 T405 73" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.45" stroke-linecap="round"/>
+            <path d="M485 147 Q475 129 490 111 T485 80" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.45" stroke-linecap="round"/>
+            <g stroke="#4f772d" stroke-width="5">
+              <line x1="90" y1="20" x2="90" y2="215"/>
+              <line x1="112" y1="40" x2="112" y2="215"/>
+              <line x1="710" y1="30" x2="710" y2="215"/>
+            </g>
+            <text x="32" y="44" font-family="sans-serif" font-size="14" font-weight="bold" fill="#f7e8d0" opacity="0.9">HAKONE GORA ONSEN &amp; KAISEKI</text>
+          </svg>
+          <span class="visual-caption">強羅の源泉かけ流し露天風呂とお部屋食懐石イメージ</span>
+        </div>
+        <div class="hotel-body">
+          <h3 class="hotel-name">2. レジーナリゾート箱根 雲外荘</h3>
+          <p class="hotel-catch">源泉かけ流し温泉と本格懐石料理を「お部屋食」で堪能する贅沢旅</p>
+          <p class="hotel-desc">
+            箱根・強羅の閑静な高台に佇む、わずか10室のプライベート感あふれる温泉旅館です。夕食・朝食ともに本格日本料理（懐石）をお部屋でゆっくり味わえるため、お父様・お母様への親孝行旅行としても大人気。愛犬をお留守番させることなく極上の美食と温泉を楽しめます。
+          </p>
+          <div class="price-box">
+            <div class="price-main">
+              <span class="price-label">💰 1泊2日 料金目安（大人4名＋トイプードル1匹）</span>
+              <span class="price-value">4名合計 約140,000円 〜 220,000円前後</span>
+            </div>
+            <p class="price-note">
+              1名あたり約35,000円〜55,000円（部屋食・朝夕懐石＆客室温泉付き）／小型犬1〜2頭まで宿泊無料プランあり（※シーズンにより変動）
+            </p>
+          </div>
+          <div class="points-grid">
+            <div class="point-box">
+              <h4>4名宿泊のおすすめ客室</h4>
+              <p>デラックスルーム等で最大4名まで宿泊可能。客室に強羅の源泉かけ流し露天風呂（または半露天風呂）を完備。</p>
+            </div>
+            <div class="point-box">
+              <h4>最高の思い出ポイント</h4>
+              <p>滑りにくい床材や飛び出し防止ゲートなど愛犬仕様が徹底されており、初めての温泉旅行でも安心です。</p>
+            </div>
+          </div>
+          <div class="hotel-actions">
+            <span class="hp-url-text">公式URL：https://www.regina-resorts.com/ungaiso/</span>
+            <a href="https://www.regina-resorts.com/ungaiso/" target="_blank" rel="noopener noreferrer" class="btn-hp">公式ホームページで写真・空室を見る ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. ホテルエピナール那須 -->
+      <article class="hotel-card" data-hotel-id="hotel-3" data-tags="tochigi-gunma budget">
+        <div class="hotel-header">
+          <div class="header-left">
+            <span class="hotel-tag">世代を超えて楽しめる総合リゾート</span>
+            <span class="hotel-area">栃木県那須町（那須高原）</span>
+          </div>
+          <button type="button" class="fav-btn" aria-pressed="false">☆ 候補に入れる</button>
+        </div>
+        <div class="hotel-visual">
+          <svg viewBox="0 0 800 215" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ホテルエピナール那須 イメージイラスト">
+            <defs>
+              <linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#56ccf2"/>
+                <stop offset="100%" stop-color="#dff6ff"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="215" fill="url(#sky3)"/>
+            <path d="M0 142 L160 68 L310 128 L490 56 L690 132 L800 92 L800 215 L0 215 Z" fill="#6b9ac4" opacity="0.7"/>
+            <path d="M0 156 Q280 122 540 152 T800 137 L800 215 L0 215 Z" fill="#52b788"/>
+            <g transform="translate(310, 58)">
+              <rect x="0" y="18" width="180" height="88" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+              <polygon points="-8,18 90,-4 188,18" fill="#3a6ea5"/>
+              <g fill="#bae6fd">
+                <rect x="18" y="32" width="22" height="16" rx="2"/><rect x="52" y="32" width="22" height="16" rx="2"/>
+                <rect x="106" y="32" width="22" height="16" rx="2"/><rect x="140" y="32" width="22" height="16" rx="2"/>
+                <rect x="18" y="58" width="22" height="16" rx="2"/><rect x="52" y="58" width="22" height="16" rx="2"/>
+                <rect x="106" y="58" width="22" height="16" rx="2"/><rect x="140" y="58" width="22" height="16" rx="2"/>
+              </g>
+            </g>
+            <text x="32" y="44" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1d4e89" opacity="0.85">NASU HIGHLAND RESORT &amp; SPA</text>
+          </svg>
+          <span class="visual-caption">那須高原の大自然に抱かれた大型リゾートホテルイメージ</span>
+        </div>
+        <div class="hotel-body">
+          <h3 class="hotel-name">3. ホテルエピナール那須（テラス棟 ペットホテル棟）</h3>
+          <p class="hotel-catch">専用棟で愛犬と気兼ねなく滞在！豪華バイキング＆巨大露天風呂も満喫</p>
+          <p class="hotel-desc">
+            那須高原の広大な敷地に建つ総合リゾートホテル。愛犬連れ専用の「テラス棟（ペットホテル棟）」は独立した造りになっており、周囲に気兼ねなく過ごせます。宿泊者は本館の巨大な露天風呂や温水プール、季節の食材を使った豪華バイキングなども利用できるため、家族全員の希望が叶います。
+          </p>
+          <div class="price-box">
+            <div class="price-main">
+              <span class="price-label">💰 1泊2日 料金目安（大人4名＋トイプードル1匹）</span>
+              <span class="price-value">4名合計 約76,000円 〜 120,000円前後</span>
+            </div>
+            <p class="price-note">
+              1名あたり約19,000円〜30,000円（朝夕バイキング付きプラン目安）／愛犬宿泊料：小型犬1頭 別途4,400円〜5,500円前後
+            </p>
+          </div>
+          <div class="points-grid">
+            <div class="point-box">
+              <h4>4名宿泊のおすすめ客室</h4>
+              <p>テラス棟の「ドッグフレンドリールーム（44㎡）」は床暖房完備で最大4名まで宿泊可能。</p>
+            </div>
+            <div class="point-box">
+              <h4>最高の思い出ポイント</h4>
+              <p>専用ドッグランや愛犬預かりサービスもあり、観光や温泉の時間も柔軟にスケジュールを組めます。</p>
+            </div>
+          </div>
+          <div class="hotel-actions">
+            <span class="hp-url-text">公式URL：https://www.epinard.jp/</span>
+            <a href="https://www.epinard.jp/" target="_blank" rel="noopener noreferrer" class="btn-hp">公式ホームページで写真・空室を見る ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. レジーナリゾート鴨川 -->
+      <article class="hotel-card" data-hotel-id="hotel-4" data-tags="chiba ocean">
+        <div class="hotel-header">
+          <div class="header-left">
+            <span class="hotel-tag">全室オーシャンビュー</span>
+            <span class="hotel-area">千葉県鴨川市（南房総）</span>
+          </div>
+          <button type="button" class="fav-btn" aria-pressed="false">☆ 候補に入れる</button>
+        </div>
+        <div class="hotel-visual">
+          <svg viewBox="0 0 800 215" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="レジーナリゾート鴨川 イメージイラスト">
+            <defs>
+              <linearGradient id="sky4" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#38bdf8"/>
+                <stop offset="100%" stop-color="#bae6fd"/>
+              </linearGradient>
+              <linearGradient id="sea4" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#0284c7"/>
+                <stop offset="100%" stop-color="#0369a1"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="215" fill="url(#sky4)"/>
+            <circle cx="670" cy="52" r="26" fill="#fef08a" opacity="0.9"/>
+            <rect x="0" y="115" width="800" height="72" fill="url(#sea4)"/>
+            <path d="M40 135 Q120 129 200 135 T360 135" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.5"/>
+            <path d="M440 152 Q520 146 600 152 T760 152" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.5"/>
+            <path d="M0 179 Q350 169 800 183 L800 215 L0 215 Z" fill="#f3e5ab"/>
+            <g transform="translate(115, 70)">
+              <path d="M12 115 Q18 65 8 18" fill="none" stroke="#7c5338" stroke-width="7" stroke-linecap="round"/>
+              <path d="M8 18 Q-22 10 -34 32" fill="none" stroke="#2d6a4f" stroke-width="5" stroke-linecap="round"/>
+              <path d="M8 18 Q38 8 50 30" fill="none" stroke="#2d6a4f" stroke-width="5" stroke-linecap="round"/>
+              <path d="M8 18 Q-12 -6 -28 8" fill="none" stroke="#40916c" stroke-width="5" stroke-linecap="round"/>
+              <path d="M8 18 Q28 -6 44 8" fill="none" stroke="#40916c" stroke-width="5" stroke-linecap="round"/>
+            </g>
+            <text x="32" y="44" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0c4a6e" opacity="0.85">KAMOGAWA OCEANFRONT DOG RESORT</text>
+          </svg>
+          <span class="visual-caption">太平洋を一望する全室オーシャンビューリゾートイメージ</span>
+        </div>
+        <div class="hotel-body">
+          <h3 class="hotel-name">4. レジーナリゾート鴨川</h3>
+          <p class="hotel-catch">太平洋を一望する絶景！海辺のお散歩と南房総の海の幸を満喫</p>
+          <p class="hotel-desc">
+            南房総の温暖な海沿いに位置し、すべての客室から美しい太平洋を望むシーサイドリゾートです。目の前の海岸遊歩道での朝のお散歩は爽快そのもの。館内にはドッグランや愛犬と楽しめるプール、足洗い場なども完備されており、リゾート気分たっぷりの家族写真が撮れます。
+          </p>
+          <div class="price-box">
+            <div class="price-main">
+              <span class="price-label">💰 1泊2日 料金目安（大人4名＋トイプードル1匹）</span>
+              <span class="price-value">4名合計 約110,000円 〜 170,000円前後</span>
+            </div>
+            <p class="price-note">
+              1名あたり約27,500円〜42,500円（朝夕食付き・オーシャンビュー客室）／小型犬1〜2頭まで宿泊無料プランあり（※時期により変動）
+            </p>
+          </div>
+          <div class="points-grid">
+            <div class="point-box">
+              <h4>4名宿泊のおすすめ客室</h4>
+              <p>60㎡の開放感ある「コーナーデラックス」で最大4名まで宿泊可能。海を眺めるビューバス付き。</p>
+            </div>
+            <div class="point-box">
+              <h4>最高の思い出ポイント</h4>
+              <p>地元・房総の新鮮な魚介を使ったディナーをレストランで愛犬と一緒に楽しめます。</p>
+            </div>
+          </div>
+          <div class="hotel-actions">
+            <span class="hp-url-text">公式URL：https://www.regina-resorts.com/kamogawa/</span>
+            <a href="https://www.regina-resorts.com/kamogawa/" target="_blank" rel="noopener noreferrer" class="btn-hp">公式ホームページで写真・空室を見る ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5. ゆとりろガーデン北軽井沢with DOGS -->
+      <article class="hotel-card" data-hotel-id="hotel-5" data-tags="tochigi-gunma budget">
+        <div class="hotel-header">
+          <div class="header-left">
+            <span class="hotel-tag">爽快高原＆4ベッドルーム</span>
+            <span class="hotel-area">群馬県嬬恋村（北軽井沢エリア）</span>
+          </div>
+          <button type="button" class="fav-btn" aria-pressed="false">☆ 候補に入れる</button>
+        </div>
+        <div class="hotel-visual">
+          <svg viewBox="0 0 800 215" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ゆとりろガーデン北軽井沢with DOGS イメージイラスト">
+            <defs>
+              <linearGradient id="sky5" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#1e3a5f"/>
+                <stop offset="65%" stop-color="#3b6e8c"/>
+                <stop offset="100%" stop-color="#8ecae6"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="215" fill="url(#sky5)"/>
+            <g fill="#ffffff" opacity="0.85">
+              <circle cx="140" cy="34" r="2"/><circle cx="240" cy="52" r="1.5"/><circle cx="380" cy="28" r="2.2"/>
+              <circle cx="520" cy="44" r="1.8"/><circle cx="660" cy="30" r="2"/><circle cx="730" cy="58" r="1.5"/>
+            </g>
+            <path d="M120 162 L350 56 L430 60 L680 162 Z" fill="#2b4c65"/>
+            <path d="M350 56 L390 58 L430 60 L455 80 L325 80 Z" fill="#e2e8f0" opacity="0.75"/>
+            <path d="M0 152 Q400 132 800 155 L800 215 L0 215 Z" fill="#3a7d44"/>
+            <g fill="#1b4332">
+              <polygon points="85,92 65,157 105,157"/>
+              <polygon points="120,105 102,159 138,159"/>
+              <polygon points="695,89 675,157 715,157"/>
+              <polygon points="730,103 712,159 748,159"/>
+            </g>
+            <text x="32" y="44" font-family="sans-serif" font-size="14" font-weight="bold" fill="#e0f2fe" opacity="0.9">KITA-KARUIZAWA HIGHLAND &amp; STARRY SKY</text>
+          </svg>
+          <span class="visual-caption">浅間山麓の高原ドッグランと満天の星空イメージ</span>
+        </div>
+        <div class="hotel-body">
+          <h3 class="hotel-name">5. ゆとりろガーデン北軽井沢with DOGS</h3>
+          <p class="hotel-catch">大人4人が一人1ベッドで快適！大自然のドッグラン＆温泉ステイ</p>
+          <p class="hotel-desc">
+            群馬県嬬恋村の浅間山麓に広がる自然豊かな高原リゾート。広大な天然芝ドッグランに加えて全天候型の室内ドッグランも備えているため、当日の天候に左右されずトイプードルちゃんと遊べます。夜は満天の星空や高原ならではのグルメ、温泉大浴場でリフレッシュできます。
+          </p>
+          <div class="price-box">
+            <div class="price-main">
+              <span class="price-label">💰 1泊2日 料金目安（大人4名＋トイプードル1匹）</span>
+              <span class="price-value">4名合計 約64,000円 〜 100,000円前後</span>
+            </div>
+            <p class="price-note">
+              1名あたり約16,000円〜25,000円（朝夕食付きプラン目安）／愛犬宿泊料：小型犬1頭 別途3,300円前後（※時期・プランにより変動）
+            </p>
+          </div>
+          <div class="points-grid">
+            <div class="point-box">
+              <h4>4名宿泊のおすすめ客室</h4>
+              <p>75㎡の広々とした客室にベッドが4台並ぶルームタイプがあり、大人4名でもゆったり就寝可能。</p>
+            </div>
+            <div class="point-box">
+              <h4>最高の思い出ポイント</h4>
+              <p>屋外・屋内の2種類のドッグランと温泉大浴場が揃い、アクティブ派のご家族に最適です。</p>
+            </div>
+          </div>
+          <div class="hotel-actions">
+            <span class="hp-url-text">公式URL：https://www.yutorelo-kitakaruizawa.com/</span>
+            <a href="https://www.yutorelo-kitakaruizawa.com/" target="_blank" rel="noopener noreferrer" class="btn-hp">公式ホームページで写真・空室を見る ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6. 愛犬と楽しむ温泉旅館 鬼怒川絆 -->
+      <article class="hotel-card" data-hotel-id="hotel-6" data-tags="tochigi-gunma in-room">
+        <div class="hotel-header">
+          <div class="header-left">
+            <span class="hotel-tag">純和風日本庭園＆部屋食懐石</span>
+            <span class="hotel-new-badge">NEW追加</span>
+            <span class="hotel-area">栃木県日光市（鬼怒川温泉）</span>
+          </div>
+          <button type="button" class="fav-btn" aria-pressed="false">☆ 候補に入れる</button>
+        </div>
+        <div class="hotel-visual">
+          <svg viewBox="0 0 800 215" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="愛犬と楽しむ温泉旅館 鬼怒川絆 イメージイラスト">
+            <defs>
+              <linearGradient id="sky6" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#f3e9d2"/>
+                <stop offset="100%" stop-color="#d8e2dc"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="215" fill="url(#sky6)"/>
+            <path d="M0 125 Q220 75 450 115 T800 95 L800 215 L0 215 Z" fill="#6b8e78" opacity="0.65"/>
+            <ellipse cx="430" cy="185" rx="230" ry="26" fill="#5fa8d3" opacity="0.7"/>
+            <path d="M350 175 Q430 142 510 175" fill="none" stroke="#9e2a2b" stroke-width="8" stroke-linecap="round"/>
+            <g transform="translate(135, 78)">
+              <rect x="20" y="34" width="160" height="58" fill="#fffcf5" stroke="#5c4033" stroke-width="2"/>
+              <polygon points="0,36 100,4 200,36" fill="#3d405b"/>
+              <rect x="45" y="48" width="35" height="44" fill="#f2cc8f" opacity="0.8"/>
+              <rect x="115" y="48" width="35" height="44" fill="#f2cc8f" opacity="0.8"/>
+            </g>
+            <g fill="#d9534f" opacity="0.85">
+              <circle cx="640" cy="110" r="24"/><circle cx="668" cy="118" r="19"/><circle cx="618" cy="122" r="18"/>
+              <rect x="638" y="128" width="7" height="32" fill="#5c4033"/>
+            </g>
+            <text x="32" y="44" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2d4739" opacity="0.85">KINUGAWA JAPANESE GARDEN &amp; RYOKAN</text>
+          </svg>
+          <span class="visual-caption">純和風の日本庭園と本格部屋食懐石の温泉旅館イメージ</span>
+        </div>
+        <div class="hotel-body">
+          <h3 class="hotel-name">6. 愛犬と楽しむ温泉旅館 鬼怒川絆</h3>
+          <p class="hotel-catch">純和風の日本庭園と本格懐石を「お部屋食」で堪能する至福の和旅館</p>
+          <p class="hotel-desc">
+            鬼怒川温泉エリアに佇む純和風の愛犬同伴専門旅館です。お父様・お母様にも喜ばれる本格的な日本旅館のおもてなしと、愛犬への細やかな配慮が高いレベルで両立。美しい日本庭園や専用ドッグランもあり、三世代・大人家族での特別な記念日旅行にも選ばれています。
+          </p>
+          <div class="price-box">
+            <div class="price-main">
+              <span class="price-label">💰 1泊2日 料金目安（大人4名＋トイプードル1匹）</span>
+              <span class="price-value">4名合計 約140,000円 〜 220,000円前後</span>
+            </div>
+            <p class="price-note">
+              1名あたり約35,000円〜55,000円目安（朝夕食・部屋食懐石付きプラン／※特別室・時期により変動）
+            </p>
+          </div>
+          <div class="points-grid">
+            <div class="point-box">
+              <h4>4名宿泊のおすすめ客室</h4>
+              <p>天然温泉の専用露天風呂を備えた約95㎡の特別室「紺碧」をはじめ、最大4名でゆったり泊まれる広い和洋室・特別室を用意。</p>
+            </div>
+            <div class="point-box">
+              <h4>最高の思い出ポイント</h4>
+              <p>朝夕食ともに季節の懐石料理を「お部屋食」でいただけるため、食事中もトイプードルちゃんとお留守番なしで一緒に過ごせます。</p>
+            </div>
+          </div>
+          <div class="hotel-actions">
+            <span class="hp-url-text">公式URL：https://kizuna-kinugawa.com/</span>
+            <a href="https://kizuna-kinugawa.com/" target="_blank" rel="noopener noreferrer" class="btn-hp">公式ホームページで写真・空室を見る ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7. ＆WAN九十九里 -->
+      <article class="hotel-card" data-hotel-id="hotel-7" data-tags="chiba ocean budget">
+        <div class="hotel-header">
+          <div class="header-left">
+            <span class="hotel-tag">海辺のオーベルジュ＆本格フレンチ</span>
+            <span class="hotel-new-badge">NEW追加</span>
+            <span class="hotel-area">千葉県山武市（九十九里浜・都心から車で約1時間）</span>
+          </div>
+          <button type="button" class="fav-btn" aria-pressed="false">☆ 候補に入れる</button>
+        </div>
+        <div class="hotel-visual">
+          <svg viewBox="0 0 800 215" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="＆WAN九十九里 イメージイラスト">
+            <defs>
+              <linearGradient id="sky7" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#ff9e7d"/>
+                <stop offset="55%" stop-color="#ffd6a5"/>
+                <stop offset="100%" stop-color="#a0c4ff"/>
+              </linearGradient>
+              <linearGradient id="sea7" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#277da1"/>
+                <stop offset="100%" stop-color="#1d3557"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="215" fill="url(#sky7)"/>
+            <circle cx="400" cy="112" r="30" fill="#fff3b0" opacity="0.9"/>
+            <rect x="0" y="115" width="800" height="58" fill="url(#sea7)"/>
+            <path d="M0 165 Q250 155 520 165 T800 160 L800 215 L0 215 Z" fill="#6a994e"/>
+            <path d="M0 185 Q380 178 800 188 L800 215 L0 215 Z" fill="#e9d8a6"/>
+            <text x="32" y="44" font-family="sans-serif" font-size="14" font-weight="bold" fill="#3d2c2e" opacity="0.85">KUJUKURI BEACHFRONT AUBERGE &amp; LAWN</text>
+          </svg>
+          <span class="visual-caption">九十九里浜すぐの天然芝ドッグランと海辺オーベルジュイメージ</span>
+        </div>
+        <div class="hotel-body">
+          <h3 class="hotel-name">7. ＆WAN九十九里</h3>
+          <p class="hotel-catch">九十九里浜まで徒歩すぐ！広大な天然芝ランと本格フレンチフルコース</p>
+          <p class="hotel-desc">
+            九十九里海岸の目の前に位置するオーシャンビューのドッグリゾートです。都心から車で約1時間とアクセスが良く、到着後すぐに海辺のお散歩や広大な天然芝ドッグランを満喫できます。食にこだわるご家族も大満足の本格フレンチオーベルジュです。
+          </p>
+          <div class="price-box">
+            <div class="price-main">
+              <span class="price-label">💰 1泊2日 料金目安（大人4名＋トイプードル1匹）</span>
+              <span class="price-value">4名合計 約80,000円 〜 120,000円前後</span>
+            </div>
+            <p class="price-note">
+              1名あたり約20,000円〜30,000円目安（朝夕食・本格フレンチ付き／愛犬1頭無料プランあり）
+            </p>
+          </div>
+          <div class="points-grid">
+            <div class="point-box">
+              <h4>4名宿泊のおすすめ客室</h4>
+              <p>オーシャン＆スカイビューのスーペリアルーム（35.4㎡）などでエキストラベッド利用により大人4名宿泊が可能です。</p>
+            </div>
+            <div class="point-box">
+              <h4>最高の思い出ポイント</h4>
+              <p>地元・千葉の海の幸や山の幸を使った本格フレンチフルコースを愛犬同伴レストランで味わえます。</p>
+            </div>
+          </div>
+          <div class="hotel-actions">
+            <span class="hp-url-text">公式URL：https://andwan-hotel.jp/kujukuri/</span>
+            <a href="https://andwan-hotel.jp/kujukuri/" target="_blank" rel="noopener noreferrer" class="btn-hp">公式ホームページで写真・空室を見る ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 8. コレドール湯河原 Dog＆Resort -->
+      <article class="hotel-card" data-hotel-id="hotel-8" data-tags="kanagawa">
+        <div class="hotel-header">
+          <div class="header-left">
+            <span class="hotel-tag">名湯・湯河原＆創作フレンチ</span>
+            <span class="hotel-new-badge">NEW追加</span>
+            <span class="hotel-area">神奈川県湯河原町（湯河原温泉）</span>
+          </div>
+          <button type="button" class="fav-btn" aria-pressed="false">☆ 候補に入れる</button>
+        </div>
+        <div class="hotel-visual">
+          <svg viewBox="0 0 800 215" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="コレドール湯河原 Dog＆Resort イメージイラスト">
+            <defs>
+              <linearGradient id="sky8" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#84a59d"/>
+                <stop offset="100%" stop-color="#f7ede2"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="215" fill="url(#sky8)"/>
+            <path d="M0 140 Q180 75 380 125 T800 85 L800 215 L0 215 Z" fill="#52796f"/>
+            <path d="M0 165 Q280 135 560 162 T800 145 L800 215 L0 215 Z" fill="#354f52"/>
+            <g transform="translate(275, 76)">
+              <rect x="0" y="15" width="250" height="72" rx="8" fill="#fffdf9" stroke="#d6ccc2" stroke-width="2"/>
+              <rect x="24" y="30" width="42" height="24" rx="3" fill="#bde0fe"/>
+              <rect x="82" y="30" width="42" height="24" rx="3" fill="#bde0fe"/>
+              <rect x="140" y="30" width="42" height="24" rx="3" fill="#bde0fe"/>
+              <rect x="198" y="30" width="32" height="44" rx="3" fill="#c86d51"/>
+            </g>
+            <text x="32" y="44" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2f3e46" opacity="0.85">YUGAWARA ONSEN &amp; FRENCH DOG RESORT</text>
+          </svg>
+          <span class="visual-caption">穏やかな湯河原温泉と創作フレンチのドッグリゾートイメージ</span>
+        </div>
+        <div class="hotel-body">
+          <h3 class="hotel-name">8. コレドール湯河原 Dog＆Resort</h3>
+          <p class="hotel-catch">箱根より落ち着いた名湯・湯河原で、温泉と地産地消の創作フレンチを満喫</p>
+          <p class="hotel-desc">
+            歴史ある湯河原温泉に佇むスタイリッシュなドッグリゾートです。温暖な気候で都心からのアクセスもスムーズなため、ご両親の移動負担が少なく、大人家族でのんびり寛ぐ旅にぴったり。館内設備も愛犬目線で充実しています。
+          </p>
+          <div class="price-box">
+            <div class="price-main">
+              <span class="price-label">💰 1泊2日 料金目安（大人4名＋トイプードル1匹）</span>
+              <span class="price-value">4名合計 約110,000円 〜 170,000円前後</span>
+            </div>
+            <p class="price-note">
+              1名あたり約28,000円〜43,000円目安（朝夕食・創作フレンチ＆湯河原温泉大浴場付き）
+            </p>
+          </div>
+          <div class="points-grid">
+            <div class="point-box">
+              <h4>4名宿泊のおすすめ客室</h4>
+              <p>58㎡のゆとりある「デラックスコーナールーム」などで最大4名まで宿泊でき、家族4人でも広々と寛げます。</p>
+            </div>
+            <div class="point-box">
+              <h4>最高の思い出ポイント</h4>
+              <p>湯河原の温泉大浴場に加え、地産地消の創作フレンチ、屋外・屋内ドッグラン、グルーミングルームまで完備しています。</p>
+            </div>
+          </div>
+          <div class="hotel-actions">
+            <span class="hp-url-text">公式URL：https://corredor-y.jp/</span>
+            <a href="https://corredor-y.jp/" target="_blank" rel="noopener noreferrer" class="btn-hp">公式ホームページで写真・空室を見る ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 9. 農園リゾート THE FARM -->
+      <article class="hotel-card" data-hotel-id="hotel-9" data-tags="chiba budget">
+        <div class="hotel-header">
+          <div class="header-left">
+            <span class="hotel-tag">BBQ＆収穫体験！農園グランピング</span>
+            <span class="hotel-new-badge">NEW追加</span>
+            <span class="hotel-area">千葉県香取市（都心から車で約1時間15分）</span>
+          </div>
+          <button type="button" class="fav-btn" aria-pressed="false">☆ 候補に入れる</button>
+        </div>
+        <div class="hotel-visual">
+          <svg viewBox="0 0 800 215" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="農園リゾート THE FARM イメージイラスト">
+            <defs>
+              <linearGradient id="sky9" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#f6bd60"/>
+                <stop offset="100%" stop-color="#f7ede2"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="215" fill="url(#sky9)"/>
+            <path d="M0 135 Q240 105 480 135 T800 120 L800 215 L0 215 Z" fill="#84a98c"/>
+            <path d="M0 155 Q300 135 600 158 T800 148 L800 215 L0 215 Z" fill="#52796f"/>
+            <g transform="translate(245, 78)">
+              <rect x="0" y="65" width="190" height="10" fill="#8b5a2b"/>
+              <polygon points="30,65 95,12 160,65" fill="#fffdf8" stroke="#c86d51" stroke-width="3"/>
+              <polygon points="75,65 95,34 115,65" fill="#e9c46a"/>
+            </g>
+            <g transform="translate(500, 146)">
+              <line x1="0" y1="22" x2="24" y2="12" stroke="#5c4033" stroke-width="4"/>
+              <line x1="24" y1="22" x2="0" y2="12" stroke="#5c4033" stroke-width="4"/>
+              <path d="M12 0 Q20 10 12 18 Q4 10 12 0 Z" fill="#e76f51"/>
+            </g>
+            <text x="32" y="44" font-family="sans-serif" font-size="14" font-weight="bold" fill="#3d405b" opacity="0.85">FARM GLAMPING, BBQ &amp; NATURAL ONSEN</text>
+          </svg>
+          <span class="visual-caption">ウッドデッキBBQ・収穫体験・天然温泉が揃う農園リゾートイメージ</span>
+        </div>
+        <div class="hotel-body">
+          <h3 class="hotel-name">9. 農園リゾート THE FARM</h3>
+          <p class="hotel-catch">ホテルとは違う特別な体験！BBQ・野菜収穫・天然温泉が揃う農園コテージ</p>
+          <p class="hotel-desc">
+            広大な農園の中にコテージやグランピング施設、天然温泉が揃うアウトドアリゾートです。ご自身や妹様もワクワクするアクティブな1泊2日を作りたい場合にぴったり。ホテル並みの快適設備を備えたコテージなので、アウトドア初心者やご両親も安心です。
+          </p>
+          <div class="price-box">
+            <div class="price-main">
+              <span class="price-label">💰 1泊2日 料金目安（大人4名＋トイプードル1匹）</span>
+              <span class="price-value">4名合計 約85,000円 〜 120,000円前後</span>
+            </div>
+            <p class="price-note">
+              1名あたり約21,000円〜30,000円目安（ドギーコテージ宿泊・BBQ夕食・朝食・天然温泉「かりんの湯」利用込み）
+            </p>
+          </div>
+          <div class="points-grid">
+            <div class="point-box">
+              <h4>4名宿泊のおすすめ客室</h4>
+              <p>愛犬と一緒に泊まれる定員4名仕様の「ドギーコテージ」を用意。ドッグランも近く、プライベート感も抜群です。</p>
+            </div>
+            <div class="point-box">
+              <h4>最高の思い出ポイント</h4>
+              <p>プライベートデッキでのBBQや焚き火、季節の野菜収穫体験、施設内の天然温泉「かりんの湯」まで丸ごと楽しめます。</p>
+            </div>
+          </div>
+          <div class="hotel-actions">
+            <span class="hp-url-text">公式URL：https://www.thefarm.jp/</span>
+            <a href="https://www.thefarm.jp/" target="_blank" rel="noopener noreferrer" class="btn-hp">公式ホームページで写真・空室を見る ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 10. ゆるり奥日光with DOGS -->
+      <article class="hotel-card" data-hotel-id="hotel-10" data-tags="tochigi-gunma">
+        <div class="hotel-header">
+          <div class="header-left">
+            <span class="hotel-tag">乳白色の硫黄泉かけ流し</span>
+            <span class="hotel-new-badge">NEW追加</span>
+            <span class="hotel-area">栃木県日光市（奥日光湯元温泉）</span>
+          </div>
+          <button type="button" class="fav-btn" aria-pressed="false">☆ 候補に入れる</button>
+        </div>
+        <div class="hotel-visual">
+          <svg viewBox="0 0 800 215" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ゆるり奥日光with DOGS イメージイラスト">
+            <defs>
+              <linearGradient id="sky10" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#3d5a80"/>
+                <stop offset="100%" stop-color="#98c1d9"/>
+              </linearGradient>
+              <linearGradient id="milky10" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#e0fbfc"/>
+                <stop offset="100%" stop-color="#a8dadc"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="215" fill="url(#sky10)"/>
+            <path d="M0 135 L190 55 L410 130 L620 50 L800 125 L800 215 L0 215 Z" fill="#293241" opacity="0.8"/>
+            <rect x="210" y="148" width="380" height="54" rx="14" fill="#6c584c"/>
+            <rect x="224" y="158" width="352" height="36" rx="8" fill="url(#milky10)"/>
+            <path d="M330 148 Q322 128 335 110 T330 82" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.5" stroke-linecap="round"/>
+            <path d="M460 148 Q470 128 455 110 T462 82" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.5" stroke-linecap="round"/>
+            <text x="32" y="44" font-family="sans-serif" font-size="14" font-weight="bold" fill="#e0fbfc" opacity="0.9">OKUNIKKO YUMOTO SULFUR HOT SPRING</text>
+          </svg>
+          <span class="visual-caption">奥日光湯元温泉の乳白色かけ流し硫黄泉イメージ</span>
+        </div>
+        <div class="hotel-body">
+          <h3 class="hotel-name">10. ゆるり奥日光with DOGS</h3>
+          <p class="hotel-catch">中禅寺湖のさらに奥へ！乳白色の名湯・硫黄泉と奥日光の自然に癒やされる</p>
+          <p class="hotel-desc">
+            奥日光湯元温泉の豊かな自然に囲まれた愛犬同伴温泉宿です。温泉好きのお父様・お母様に「本格的な名湯」を楽しんでもらいたい場合におすすめ。四季折々の奥日光の絶景ドライブとあわせて、心も体も温まる1泊2日が叶います。
+          </p>
+          <div class="price-box">
+            <div class="price-main">
+              <span class="price-label">💰 1泊2日 料金目安（大人4名＋トイプードル1匹）</span>
+              <span class="price-value">4名合計 約100,000円 〜 150,000円前後</span>
+            </div>
+            <p class="price-note">
+              1名あたり約25,000円〜38,000円目安（朝夕食付き）／愛犬1頭 別途4,400円（※公式サイト会員特典などあり）
+            </p>
+          </div>
+          <div class="points-grid">
+            <div class="point-box">
+              <h4>4名宿泊のおすすめ客室</h4>
+              <p>10畳以上のゆとりある和室や半露天風呂付き客室などがあり、大人4名＋小型犬でもゆったり布団やベッドで休めます。</p>
+            </div>
+            <div class="point-box">
+              <h4>最高の思い出ポイント</h4>
+              <p>湯元温泉ならではの乳白色の硫黄泉かけ流し大浴場や貸切風呂を満喫。夕食は栃木県産食材のしゃぶしゃぶ鍋や会席料理を愛犬と一緒に味わえます。</p>
+            </div>
+          </div>
+          <div class="hotel-actions">
+            <span class="hp-url-text">公式URL：https://yururi-okunikko.com/</span>
+            <a href="https://yururi-okunikko.com/" target="_blank" rel="noopener noreferrer" class="btn-hp">公式ホームページで写真・空室を見る ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 11. 箱根強羅グアムドッグ本店 -->
+      <article class="hotel-card" data-hotel-id="hotel-11" data-tags="kanagawa">
+        <div class="hotel-header">
+          <div class="header-left">
+            <span class="hotel-tag">愛犬用温泉＆記念撮影が充実</span>
+            <span class="hotel-new-badge">NEW追加</span>
+            <span class="hotel-area">神奈川県箱根町（強羅温泉）</span>
+          </div>
+          <button type="button" class="fav-btn" aria-pressed="false">☆ 候補に入れる</button>
+        </div>
+        <div class="hotel-visual">
+          <svg viewBox="0 0 800 215" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="箱根強羅グアムドッグ本店 イメージイラスト">
+            <defs>
+              <linearGradient id="sky11" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#f4a261"/>
+                <stop offset="50%" stop-color="#e76f51"/>
+                <stop offset="100%" stop-color="#2a9d8f"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="215" fill="url(#sky11)"/>
+            <circle cx="150" cy="115" r="46" fill="#ffffff" opacity="0.18"/>
+            <circle cx="650" cy="95" r="56" fill="#ffffff" opacity="0.18"/>
+            <path d="M0 155 Q240 135 500 158 T800 145 L800 215 L0 215 Z" fill="#264653"/>
+            <g transform="translate(320, 68)">
+              <path d="M20 90 A60 60 0 0 1 140 90" fill="none" stroke="#fff3b0" stroke-width="8" stroke-linecap="round"/>
+              <circle cx="80" cy="65" r="14" fill="#ffe6a7"/>
+              <text x="54" y="106" font-family="sans-serif" font-size="12" font-weight="bold" fill="#ffffff">PHOTO SPOT</text>
+            </g>
+            <text x="32" y="44" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff" opacity="0.92">HAKONE GORA DOG SPA &amp; ENTERTAINMENT</text>
+          </svg>
+          <span class="visual-caption">源泉かけ流し貸切風呂・愛犬用足湯・撮影スポット満載の温泉宿イメージ</span>
+        </div>
+        <div class="hotel-body">
+          <h3 class="hotel-name">11. 箱根強羅グアムドッグ本店</h3>
+          <p class="hotel-catch">愛犬用温泉足湯・ビュッフェ・記念撮影！家族みんなで盛り上がれる温泉宿</p>
+          <p class="hotel-desc">
+            ワンちゃんとの思い出作り・おもてなしに特化した個性派の温泉宿です。「レジーナリゾート箱根 雲外荘」が静かな高級旅館であるのに対し、こちらは愛犬と一緒に賑やかに楽しめる仕掛けが満載。家族写真をたくさん残したいご家族に人気です。
+          </p>
+          <div class="price-box">
+            <div class="price-main">
+              <span class="price-label">💰 1泊2日 料金目安（大人4名＋トイプードル1匹）</span>
+              <span class="price-value">4名合計 約110,000円 〜 180,000円前後</span>
+            </div>
+            <p class="price-note">
+              1名あたり約28,000円〜45,000円目安（朝夕食付き）／愛犬1頭 別途3,500円前後（※客室グレード・時期により変動）
+            </p>
+          </div>
+          <div class="points-grid">
+            <div class="point-box">
+              <h4>4名宿泊のおすすめ客室</h4>
+              <p>85㎡の広さがある「エグゼクティブスイート（源泉かけ流し露天風呂付）」などで1〜4名までゆったり宿泊可能です。</p>
+            </div>
+            <div class="point-box">
+              <h4>最高の思い出ポイント</h4>
+              <p>源泉100％かけ流しの貸切風呂や愛犬用の温泉足湯、愛犬ビュッフェ、フォトジェニックな撮影スポットが揃っています。</p>
+            </div>
+          </div>
+          <div class="hotel-actions">
+            <span class="hp-url-text">公式URL：http://www.guamdog.com/</span>
+            <a href="http://www.guamdog.com/" target="_blank" rel="noopener noreferrer" class="btn-hp">公式ホームページで写真・空室を見る ↗</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <h2 class="section-title" id="compareSection">全11施設 一覧比較表</h2>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>No. / 宿泊施設名</th>
+            <th>エリア</th>
+            <th>1泊2日 金額感<br>（大人4名＋犬1匹）</th>
+            <th>4名対応客室の例</th>
+            <th>食事・温泉・体験の特徴</th>
+            <th>公式HP</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="宿泊施設名"><strong>1. 小谷流の里 ドギーズアイランド</strong></td>
+            <td data-label="エリア">千葉県八街市</td>
+            <td data-label="1泊2日 金額感"><strong>約8万〜13万円</strong><small>（1人 約2万〜3.2万円）</small></td>
+            <td data-label="4名対応客室の例">デラックススイート / サウスウイング</td>
+            <td data-label="食事・温泉・体験の特徴">愛犬同伴レストラン充実・天然芝ラン多数</td>
+            <td data-label="公式HP"><a href="https://doggys-island.jp/" target="_blank" rel="noopener noreferrer" class="table-link">公式HPを開く ↗</a></td>
+          </tr>
+          <tr>
+            <td data-label="宿泊施設名"><strong>2. レジーナリゾート箱根 雲外荘</strong></td>
+            <td data-label="エリア">神奈川県箱根町</td>
+            <td data-label="1泊2日 金額感"><strong>約14万〜22万円</strong><small>（1人 約3.5万〜5.5万円）</small></td>
+            <td data-label="4名対応客室の例">デラックスルーム（最大4名）</td>
+            <td data-label="食事・温泉・体験の特徴">部屋食の本格懐石・客室源泉かけ流し温泉</td>
+            <td data-label="公式HP"><a href="https://www.regina-resorts.com/ungaiso/" target="_blank" rel="noopener noreferrer" class="table-link">公式HPを開く ↗</a></td>
+          </tr>
+          <tr>
+            <td data-label="宿泊施設名"><strong>3. ホテルエピナール那須</strong></td>
+            <td data-label="エリア">栃木県那須町</td>
+            <td data-label="1泊2日 金額感"><strong>約7.6万〜12万円</strong><small>（1人 約1.9万〜3万円）</small></td>
+            <td data-label="4名対応客室の例">テラス棟 ドッグフレンドリー（44㎡）</td>
+            <td data-label="食事・温泉・体験の特徴">豪華バイキング・大型露天風呂・プール</td>
+            <td data-label="公式HP"><a href="https://www.epinard.jp/" target="_blank" rel="noopener noreferrer" class="table-link">公式HPを開く ↗</a></td>
+          </tr>
+          <tr>
+            <td data-label="宿泊施設名"><strong>4. レジーナリゾート鴨川</strong></td>
+            <td data-label="エリア">千葉県鴨川市</td>
+            <td data-label="1泊2日 金額感"><strong>約11万〜17万円</strong><small>（1人 約2.7万〜4.2万円）</small></td>
+            <td data-label="4名対応客室の例">コーナーデラックス（60㎡）</td>
+            <td data-label="食事・温泉・体験の特徴">全室オーシャンビュー・房総の海の幸</td>
+            <td data-label="公式HP"><a href="https://www.regina-resorts.com/kamogawa/" target="_blank" rel="noopener noreferrer" class="table-link">公式HPを開く ↗</a></td>
+          </tr>
+          <tr>
+            <td data-label="宿泊施設名"><strong>5. ゆとりろガーデン北軽井沢with DOGS</strong></td>
+            <td data-label="エリア">群馬県嬬恋村</td>
+            <td data-label="1泊2日 金額感"><strong>約6.4万〜10万円</strong><small>（1人 約1.6万〜2.5万円）</small></td>
+            <td data-label="4名対応客室の例">4ベッドルーム（75㎡）</td>
+            <td data-label="食事・温泉・体験の特徴">屋外＆室内ドッグラン・温泉大浴場</td>
+            <td data-label="公式HP"><a href="https://www.yutorelo-kitakaruizawa.com/" target="_blank" rel="noopener noreferrer" class="table-link">公式HPを開く ↗</a></td>
+          </tr>
+          <tr>
+            <td data-label="宿泊施設名"><strong>6. 愛犬と楽しむ温泉旅館 鬼怒川絆</strong></td>
+            <td data-label="エリア">栃木県日光市</td>
+            <td data-label="1泊2日 金額感"><strong>約14万〜22万円</strong><small>（1人 約3.5万〜5.5万円）</small></td>
+            <td data-label="4名対応客室の例">特別室「紺碧」（約95㎡・露天付）等</td>
+            <td data-label="食事・温泉・体験の特徴">純和風日本庭園・朝夕部屋食の本格懐石</td>
+            <td data-label="公式HP"><a href="https://kizuna-kinugawa.com/" target="_blank" rel="noopener noreferrer" class="table-link">公式HPを開く ↗</a></td>
+          </tr>
+          <tr>
+            <td data-label="宿泊施設名"><strong>7. ＆WAN九十九里</strong></td>
+            <td data-label="エリア">千葉県山武市</td>
+            <td data-label="1泊2日 金額感"><strong>約8万〜12万円</strong><small>（1人 約2万〜3万円）</small></td>
+            <td data-label="4名対応客室の例">スーペリアルーム（EXベッド利用）</td>
+            <td data-label="食事・温泉・体験の特徴">九十九里浜すぐ・天然芝ラン・本格フレンチ</td>
+            <td data-label="公式HP"><a href="https://andwan-hotel.jp/kujukuri/" target="_blank" rel="noopener noreferrer" class="table-link">公式HPを開く ↗</a></td>
+          </tr>
+          <tr>
+            <td data-label="宿泊施設名"><strong>8. コレドール湯河原 Dog＆Resort</strong></td>
+            <td data-label="エリア">神奈川県湯河原町</td>
+            <td data-label="1泊2日 金額感"><strong>約11万〜17万円</strong><small>（1人 約2.8万〜4.3万円）</small></td>
+            <td data-label="4名対応客室の例">デラックスコーナールーム（58㎡）</td>
+            <td data-label="食事・温泉・体験の特徴">湯河原温泉大浴場・創作フレンチ・屋内ラン</td>
+            <td data-label="公式HP"><a href="https://corredor-y.jp/" target="_blank" rel="noopener noreferrer" class="table-link">公式HPを開く ↗</a></td>
+          </tr>
+          <tr>
+            <td data-label="宿泊施設名"><strong>9. 農園リゾート THE FARM</strong></td>
+            <td data-label="エリア">千葉県香取市</td>
+            <td data-label="1泊2日 金額感"><strong>約8.5万〜12万円</strong><small>（1人 約2.1万〜3万円）</small></td>
+            <td data-label="4名対応客室の例">ドギーコテージ（定員4名）</td>
+            <td data-label="食事・温泉・体験の特徴">デッキBBQ・焚き火・野菜収穫・天然温泉</td>
+            <td data-label="公式HP"><a href="https://www.thefarm.jp/" target="_blank" rel="noopener noreferrer" class="table-link">公式HPを開く ↗</a></td>
+          </tr>
+          <tr>
+            <td data-label="宿泊施設名"><strong>10. ゆるり奥日光with DOGS</strong></td>
+            <td data-label="エリア">栃木県日光市</td>
+            <td data-label="1泊2日 金額感"><strong>約10万〜15万円</strong><small>（1人 約2.5万〜3.8万円）</small></td>
+            <td data-label="4名対応客室の例">10畳以上和室 / 半露天風呂付客室</td>
+            <td data-label="食事・温泉・体験の特徴">乳白色の硫黄泉かけ流し・栃木県産しゃぶしゃぶ</td>
+            <td data-label="公式HP"><a href="https://yururi-okunikko.com/" target="_blank" rel="noopener noreferrer" class="table-link">公式HPを開く ↗</a></td>
+          </tr>
+          <tr>
+            <td data-label="宿泊施設名"><strong>11. 箱根強羅グアムドッグ本店</strong></td>
+            <td data-label="エリア">神奈川県箱根町</td>
+            <td data-label="1泊2日 金額感"><strong>約11万〜18万円</strong><small>（1人 約2.8万〜4.5万円）</small></td>
+            <td data-label="4名対応客室の例">エグゼクティブスイート（85㎡・露天付）</td>
+            <td data-label="食事・温泉・体験の特徴">源泉貸切風呂・愛犬用温泉足湯・記念撮影</td>
+            <td data-label="公式HP"><a href="http://www.guamdog.com/" target="_blank" rel="noopener noreferrer" class="table-link">公式HPを開く ↗</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-caption">※金額感は大人4名・1泊2日（朝夕食付き）の一般的な目安です。曜日・季節・予約時期や別途愛犬宿泊料により変動するため、最新料金は各公式HPでご確認ください。</p>
+
+    <section class="checklist-box" id="checklistSection">
+      <h3>トイプードルちゃん連れ 1泊2日持ち物チェックリスト</h3>
+      <ul class="checklist-grid">
+        <li><label><input type="checkbox" data-check-id="c1"> 狂犬病・混合ワクチン接種証明書</label></li>
+        <li><label><input type="checkbox" data-check-id="c2"> 食べ慣れているドッグフード・おやつ</label></li>
+        <li><label><input type="checkbox" data-check-id="c3"> 首輪・ハーネス・リード</label></li>
+        <li><label><input type="checkbox" data-check-id="c4"> ウンチ袋・お散歩用マナーポーチ</label></li>
+        <li><label><input type="checkbox" data-check-id="c5"> お気に入りの毛布やおもちゃ（安心用）</label></li>
+        <li><label><input type="checkbox" data-check-id="c6"> ブラシ・体拭きシート・足拭きタオル</label></li>
+        <li><label><input type="checkbox" data-check-id="c7"> クレート・キャリーバッグ・カート</label></li>
+        <li><label><input type="checkbox" data-check-id="c8"> マナーベルト・マナーパンツ（念のため）</label></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>ご家族4名とトイプードルちゃんの1泊2日旅行が、笑顔あふれる最高の思い出になりますように！</p>
+  </footer>
+
+  <!-- スマホ片手操作用ボトムクイックバー -->
+  <nav class="mobile-bottom-nav" aria-label="クイックメニュー">
+    <a href="#filterSection" class="bottom-nav-btn">
+      <span class="nav-icon">🔍</span>
+      <span>絞り込み</span>
+    </a>
+    <button type="button" class="bottom-nav-btn highlight" id="bottomFavBtn">
+      <span class="nav-icon">★</span>
+      <span id="bottomFavLabel">候補 (0)</span>
+    </button>
+    <a href="#compareSection" class="bottom-nav-btn">
+      <span class="nav-icon">📊</span>
+      <span>一覧比較</span>
+    </a>
+    <a href="#top" class="bottom-nav-btn">
+      <span class="nav-icon">↑</span>
+      <span>先頭へ</span>
+    </a>
+  </nav>
+
+  <script>
+    (function () {
+      var STORAGE_FAV_KEY = 'kanto_dog_trip_favs_v3';
+      var STORAGE_CHK_KEY = 'kanto_dog_trip_checks_v3';
+
+      var filterButtons = document.querySelectorAll('.filter-btn');
+      var cards = document.querySelectorAll('.hotel-card');
+      var visibleCountEl = document.getElementById('visibleCount');
+      var emptyMessageEl = document.getElementById('emptyMessage');
+      var favFilterBtn = document.getElementById('favFilterBtn');
+      var bottomFavBtn = document.getElementById('bottomFavBtn');
+      var bottomFavLabel = document.getElementById('bottomFavLabel');
+      var filterSection = document.getElementById('filterSection');
+      var currentFilter = 'all';
+
+      function safeLoad(key) {
+        try {
+          var raw = localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : [];
+        } catch (e) {
+          return [];
+        }
+      }
+
+      function safeSave(key, data) {
+        try {
+          localStorage.setItem(key, JSON.stringify(data));
+        } catch (e) {
+          /* プライベートブラウズ等で保存不可でも動作継続 */
+        }
+      }
+
+      var savedFavs = safeLoad(STORAGE_FAV_KEY);
+
+      function updateFavCounters() {
+        var favCount = document.querySelectorAll('.hotel-card.is-favorite').length;
+        if (favFilterBtn) {
+          favFilterBtn.textContent = '★ 家族の候補（' + favCount + '）';
+        }
+        if (bottomFavLabel) {
+          bottomFavLabel.textContent = '候補 (' + favCount + ')';
+        }
+      }
+
+      function updateView() {
+        var visibleCount = 0;
+        cards.forEach(function (card) {
+          var tags = (card.getAttribute('data-tags') || '').split(' ');
+          var isFav = card.classList.contains('is-favorite');
+          var show = false;
+
+          if (currentFilter === 'all') {
+            show = true;
+          } else if (currentFilter === 'favorites') {
+            show = isFav;
+          } else {
+            show = tags.indexOf(currentFilter) !== -1;
+          }
+
+          if (show) {
+            card.classList.remove('hidden');
+            visibleCount++;
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+
+        visibleCountEl.textContent = '表示中：' + visibleCount + '施設 / 全' + cards.length + '施設';
+        if (visibleCount === 0) {
+          emptyMessageEl.classList.add('visible');
+        } else {
+          emptyMessageEl.classList.remove('visible');
+        }
+        updateFavCounters();
+      }
+
+      // 初期状態でお気に入り復元
+      cards.forEach(function (card) {
+        var id = card.getAttribute('data-hotel-id');
+        var btn = card.querySelector('.fav-btn');
+        if (id && savedFavs.indexOf(id) !== -1) {
+          card.classList.add('is-favorite');
+          if (btn) {
+            btn.classList.add('active');
+            btn.setAttribute('aria-pressed', 'true');
+            btn.textContent = '★ 候補リスト入り';
+          }
+        }
+      });
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          filterButtons.forEach(function (b) {
+            b.classList.remove('active');
+          });
+          btn.classList.add('active');
+          currentFilter = btn.getAttribute('data-filter');
+          updateView();
+        });
+      });
+
+      var favButtons = document.querySelectorAll('.fav-btn');
+      favButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var card = btn.closest('.hotel-card');
+          var id = card.getAttribute('data-hotel-id');
+          var isFav = card.classList.toggle('is-favorite');
+          btn.classList.toggle('active', isFav);
+          btn.setAttribute('aria-pressed', isFav ? 'true' : 'false');
+          btn.textContent = isFav ? '★ 候補リスト入り' : '☆ 候補に入れる';
+
+          var nextFavs = [];
+          cards.forEach(function (c) {
+            if (c.classList.contains('is-favorite')) {
+              nextFavs.push(c.getAttribute('data-hotel-id'));
+            }
+          });
+          safeSave(STORAGE_FAV_KEY, nextFavs);
+          updateView();
+        });
+      });
+
+      if (bottomFavBtn) {
+        bottomFavBtn.addEventListener('click', function () {
+          filterButtons.forEach(function (b) {
+            b.classList.toggle('active', b.getAttribute('data-filter') === 'favorites');
+          });
+          currentFilter = 'favorites';
+          updateView();
+          if (filterSection) {
+            filterSection.scrollIntoView({ behavior: 'smooth' });
+          }
+        });
+      }
+
+      // チェックリスト状態復元・保存
+      var savedChecks = safeLoad(STORAGE_CHK_KEY);
+      var checkboxes = document.querySelectorAll('.checklist-grid input[type="checkbox"]');
+      checkboxes.forEach(function (cb) {
+        var cid = cb.getAttribute('data-check-id');
+        if (cid && savedChecks.indexOf(cid) !== -1) {
+          cb.checked = true;
+        }
+        cb.addEventListener('change', function () {
+          var nextChecks = [];
+          checkboxes.forEach(function (item) {
+            if (item.checked) {
+              nextChecks.push(item.getAttribute('data-check-id'));
+            }
+          });
+          safeSave(STORAGE_CHK_KEY, nextChecks);
+        });
+      });
+
+      updateView();
+    })();
+  </script>
+
+</body>
+</html>
